@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-19T20:31",
+ "derniere_mise_a_jour": "2026-11-21T15:24",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -103,11 +103,16 @@
    "id": "C-003",
    "format": "Carrousel",
    "titre": "Les 2 choses",
-   "statut": "Programmé",
+   "statut": "Publié",
    "date": "2026-11-20",
    "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
-   "note": "Programmé sur Business Suite, 7 h",
-   "historique": [],
+   "note": "Publié le 20 nov. à 7 h (Business Suite)",
+   "historique": [
+    {
+     "statut": "Publié",
+     "le": "2026-11-20"
+    }
+   ],
    "sources": {
     "doc": null,
     "numero_dans_doc": null,
@@ -120,11 +125,16 @@
    "id": "C-004",
    "format": "Carrousel",
    "titre": "Ce que j'aurais aimé savoir",
-   "statut": "Programmé",
+   "statut": "Publié",
    "date": "2026-11-21",
    "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
-   "note": "Programmé sur Business Suite, 7 h",
-   "historique": [],
+   "note": "Publié le 21 nov. à 7 h (Business Suite)",
+   "historique": [
+    {
+     "statut": "Publié",
+     "le": "2026-11-21"
+    }
+   ],
    "sources": {
     "doc": null,
     "numero_dans_doc": null,
