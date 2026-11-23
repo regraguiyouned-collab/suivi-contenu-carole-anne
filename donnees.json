@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-21T15:24",
+ "derniere_mise_a_jour": "2026-11-24T00:23",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -147,11 +147,16 @@
    "id": "C-005",
    "format": "Carrousel",
    "titre": "Les 8 étapes",
-   "statut": "Programmé",
+   "statut": "Publié",
    "date": "2026-11-22",
    "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
    "note": "Programmé sur Business Suite, 7 h",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Publié",
+     "le": "2026-11-22"
+    }
+   ],
    "sources": {
     "doc": null,
     "numero_dans_doc": null,
