@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-24T00:23",
+ "derniere_mise_a_jour": "2026-11-26T15:36",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -169,14 +169,18 @@
    "id": "C-006",
    "format": "Carrousel",
    "titre": "Si tu as entre 35 et 50 ans, lis ça",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 1, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 1, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -190,14 +194,18 @@
    "id": "C-007",
    "format": "Carrousel",
    "titre": "Gérer plus de 150 Airbnb sans les acheter : sa méthode exacte",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 2, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 2, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -211,14 +219,18 @@
    "id": "C-008",
    "format": "Carrousel",
    "titre": "Bon salaire, mais pas le temps de vivre",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 3, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 3, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -232,14 +244,18 @@
    "id": "C-009",
    "format": "Carrousel",
    "titre": "Le ménage d'un Airbnb, ce n'est pas un ménage classique",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 4, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 4, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -253,14 +269,18 @@
    "id": "C-010",
    "format": "Carrousel",
    "titre": "Ton job te vide mais tu ne peux pas partir ? Fais ça",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 5, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 5, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -295,14 +315,18 @@
    "id": "C-012",
    "format": "Carrousel",
    "titre": "Tout le monde est remplaçable au travail",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 7, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 7, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -316,14 +340,18 @@
    "id": "C-013",
    "format": "Carrousel",
    "titre": "10 business « ennuyeux » qui marchent toujours",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 8, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 8, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -358,14 +386,18 @@
    "id": "C-015",
    "format": "Carrousel",
    "titre": "Ce qu'on fait pour éviter les plaintes des voyageurs",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 10, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 10, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -442,14 +474,18 @@
    "id": "C-019",
    "format": "Carrousel",
    "titre": "Le burn-out n'est pas une faiblesse",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 14, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 14, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -526,14 +562,18 @@
    "id": "C-023",
    "format": "Carrousel",
    "titre": "Comment bien lancer une nouvelle annonce",
-   "statut": "À créer",
+   "statut": "À valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 18, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+   "note": "Idée n° 18, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), commentaires en cours",
    "historique": [
     {
      "statut": "À créer",
      "le": "2026-11-19"
+    },
+    {
+     "statut": "À valider",
+     "le": "2026-11-24"
     }
    ],
    "sources": {
@@ -1082,16 +1122,18 @@
   {
    "id": "T-006",
    "tache": "Script de la vidéo YouTube",
-   "deadline": "2026-11-08",
+   "deadline": "2026-11-29",
    "fait": false,
-   "fait_le": null
+   "fait_le": null,
+   "note": "Lara relance le 24/11 ; Younes promet le script « cette semaine », à tourner avec les réels"
   },
   {
    "id": "T-007",
    "tache": "Envoyer à Lara les 10 premiers carrousels (design + copy)",
    "deadline": "2026-11-22",
-   "fait": false,
-   "fait_le": null
+   "fait": true,
+   "fait_le": "2026-11-24",
+   "lien": "https://f.io/LSNvOQdH"
   }
  ],
  "url_deplacements": "https://script.google.com/macros/s/AKfycbzFLTAo2hETPspJe6zKAqHTSxWpxfmFZyYIrIPsCgfNOZoB4kSyyjOoGqsdSoQMGAO-/exec",
