@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-27T14:05",
+ "derniere_mise_a_jour": "2026-11-27T15:14",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -755,11 +755,16 @@
    "id": "R-003",
    "format": "Réel",
    "titre": "Quelques mois après mon départ, j'ai reçu un appel",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Il faut l'anecdote de l'appel (Carole-Anne)",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 3,
@@ -771,11 +776,16 @@
    "id": "R-004",
    "format": "Réel",
    "titre": "Je soutiens toutes les femmes qui ne veulent plus de promotion",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 4,
@@ -787,11 +797,16 @@
    "id": "R-005",
    "format": "Réel",
    "titre": "Si tu as un travail, cette vidéo est pour toi",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 5,
@@ -803,11 +818,16 @@
    "id": "R-006",
    "format": "Réel",
    "titre": "Ce que j'aurais aimé dire à la femme que j'étais",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 6,
@@ -819,11 +839,16 @@
    "id": "R-007",
    "format": "Réel",
    "titre": "Tu t'ennuies au travail juste après avoir maîtrisé ton métier ?",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 7,
@@ -835,11 +860,16 @@
    "id": "R-008",
    "format": "Réel",
    "titre": "J'ai [âge] ans et j'en suis à ma [X]e vie pro",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Il faut son âge et ses métiers (Carole-Anne)",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 8,
@@ -851,11 +881,16 @@
    "id": "R-009",
    "format": "Réel",
    "titre": "Pour mes copines de 40 ans qui ont peur de se faire avoir par une formation",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 9,
@@ -867,11 +902,16 @@
    "id": "R-010",
    "format": "Réel",
    "titre": "Tier list des business qu'on vend aux femmes de 40 ans",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 10,
@@ -883,11 +923,16 @@
    "id": "R-011",
    "format": "Réel",
    "titre": "Si j'entends encore qu'on a toutes les mêmes 24 heures…",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 11,
@@ -899,11 +944,16 @@
    "id": "R-012",
    "format": "Réel",
    "titre": "Gérer des Airbnb n'est pas un « side hustle »",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 12,
@@ -915,11 +965,16 @@
    "id": "R-013",
    "format": "Réel",
    "titre": "Le pire avis qu'on a reçu (ou celui qu'on a fait supprimer)",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Il faut l'histoire d'un mauvais avis (Carole-Anne)",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 13,
@@ -931,11 +986,16 @@
    "id": "R-014",
    "format": "Réel",
    "titre": "Comment on protège les logements des mauvais voyageurs",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 14,
@@ -947,11 +1007,16 @@
    "id": "R-015",
    "format": "Réel",
    "titre": "Logement rempli à 100 % ? Tu perds de l'argent",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 15,
@@ -963,11 +1028,16 @@
    "id": "R-016",
    "format": "Réel",
    "titre": "Combien m'a rapporté un logement la 1re année, mois par mois",
-   "statut": "Idée à valider",
+   "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Il faut les chiffres mois par mois (Carole-Anne)",
-   "historique": [],
+   "historique": [
+    {
+     "statut": "Script à faire",
+     "le": "2026-11-27"
+    }
+   ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 16,
@@ -1042,7 +1112,7 @@
   {
    "id": "R-021",
    "format": "Réel",
-   "titre": "CDI 2026",
+   "titre": "CDI 2027",
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
