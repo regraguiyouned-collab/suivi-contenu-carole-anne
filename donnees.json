@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-27T22:13",
+ "derniere_mise_a_jour": "2026-11-28T18:42",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -737,7 +737,7 @@
    "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Il faut son récit de l'après-salariat (Carole-Anne)",
+   "note": "Carole-Anne a répondu le 28/11 (récit de l'après-salariat) : script à écrire",
    "historique": [
     {
      "statut": "Script à faire",
@@ -758,7 +758,7 @@
    "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Il faut l'anecdote de l'appel (Carole-Anne)",
+   "note": "Carole-Anne a répondu le 28/11 (anecdote) : script à écrire",
    "historique": [
     {
      "statut": "Script à faire",
@@ -863,7 +863,7 @@
    "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Il faut son âge et ses métiers (Carole-Anne)",
+   "note": "Carole-Anne a répondu le 28/11 (âge et parcours) : script à écrire",
    "historique": [
     {
      "statut": "Script à faire",
@@ -968,7 +968,7 @@
    "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Il faut l'histoire d'un mauvais avis (Carole-Anne)",
+   "note": "Carole-Anne a répondu le 28/11 (mauvais avis) : script à écrire",
    "historique": [
     {
      "statut": "Script à faire",
@@ -1031,7 +1031,7 @@
    "statut": "Script à faire",
    "date": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Il faut les chiffres mois par mois (Carole-Anne)",
+   "note": "Lara a donné un chiffre le 28/11 (commission d'un T2 sur un an) ; le détail mois par mois manque encore",
    "historique": [
     {
      "statut": "Script à faire",
