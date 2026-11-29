@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-28T18:42",
+ "derniere_mise_a_jour": "2026-11-29T14:48",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -713,147 +713,189 @@
    "id": "R-001",
    "format": "Réel",
    "titre": "Comment recommencer à 40 ou 50 ans, même si tu as tout perdu",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 1,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 1
    }
   },
   {
    "id": "R-002",
    "format": "Réel",
    "titre": "Ce que personne ne te dit quand tu quittes le salariat",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Carole-Anne a répondu le 28/11 (récit de l'après-salariat) : script à écrire",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 2,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 2
    }
   },
   {
    "id": "R-003",
    "format": "Réel",
    "titre": "Quelques mois après mon départ, j'ai reçu un appel",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Carole-Anne a répondu le 28/11 (anecdote) : script à écrire",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 3,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 3
    }
   },
   {
    "id": "R-004",
    "format": "Réel",
    "titre": "Je soutiens toutes les femmes qui ne veulent plus de promotion",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 4,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 4
    }
   },
   {
    "id": "R-005",
    "format": "Réel",
    "titre": "Si tu as un travail, cette vidéo est pour toi",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 5,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 5
    }
   },
   {
    "id": "R-006",
    "format": "Réel",
    "titre": "Ce que j'aurais aimé dire à la femme que j'étais",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 6,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 6
    }
   },
   {
    "id": "R-007",
    "format": "Réel",
    "titre": "Tu t'ennuies au travail juste après avoir maîtrisé ton métier ?",
-   "statut": "Script à faire",
+   "statut": "Script à valider",
    "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
+   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
    "historique": [
     {
      "statut": "Script à faire",
      "le": "2026-11-27"
+    },
+    {
+     "statut": "Script à valider",
+     "le": "2026-11-28"
     }
    ],
    "sources": {
     "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
     "numero_dans_doc": 7,
     "drive": null,
-    "metricool": null
+    "metricool": null,
+    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+    "numero_dans_doc_script": 7
    }
   },
   {
@@ -1222,7 +1264,7 @@
    "fait": false,
    "fait_le": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Promis par Younes le 27/11 : « je t'envoie ces 16 là demain »"
+   "note": "Promis par Younes le 27/11. 7 scripts sur 16 envoyés le 28/11 (idées 1 à 7) ; il en reste 9"
   }
  ],
  "url_deplacements": "https://script.google.com/macros/s/AKfycbzFLTAo2hETPspJe6zKAqHTSxWpxfmFZyYIrIPsCgfNOZoB4kSyyjOoGqsdSoQMGAO-/exec",
