@@ -1,1272 +1,1287 @@
 {
- "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-11-29T14:48",
- "donnees_exemple": false,
- "liens_rapides": [
-  {
-   "nom": "Idées carrousels",
-   "url": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit"
-  },
-  {
-   "nom": "Idées réels",
-   "url": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit"
-  },
-  {
-   "nom": "Scripts à tourner",
-   "url": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit"
-  },
-  {
-   "nom": "Drive des tournages",
-   "url": "https://drive.google.com/drive/folders/193bL_5t9wUADeCXe0eLPEQITqXkbHpsl"
-  },
-  {
-   "nom": "Freebie",
-   "url": "https://regraguiyouned-collab.github.io/plan-4-etapes/"
-  }
- ],
- "regles": {
-  "carrousels_programmes_minimum": 10,
-  "reels_en_attente_minimum": 15
- },
- "statuts": {
-  "Carrousel": [
-   "Idée à faire",
-   "Idée à valider",
-   "À créer",
-   "À valider",
-   "Programmé",
-   "Publié"
+  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
+  "derniere_mise_a_jour": "2026-11-30T23:05",
+  "donnees_exemple": false,
+  "liens_rapides": [
+    {
+      "nom": "Idées carrousels",
+      "url": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit"
+    },
+    {
+      "nom": "Idées réels",
+      "url": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit"
+    },
+    {
+      "nom": "Scripts à tourner",
+      "url": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit"
+    },
+    {
+      "nom": "Drive des tournages",
+      "url": "https://drive.google.com/drive/folders/193bL_5t9wUADeCXe0eLPEQITqXkbHpsl"
+    },
+    {
+      "nom": "Freebie",
+      "url": "https://regraguiyouned-collab.github.io/plan-4-etapes/"
+    }
   ],
-  "Réel": [
-   "Idée à faire",
-   "Idée à valider",
-   "Script à faire",
-   "Script à valider",
-   "À tourner",
-   "À monter",
-   "Prêt",
-   "Publié"
-  ]
- },
- "qui_doit_agir": {
-  "Idée à valider": "Lara",
-  "À valider": "Lara",
-  "Script à valider": "Lara",
-  "À tourner": "Carole-Anne"
- },
- "contenus": [
-  {
-   "id": "C-001",
-   "format": "Carrousel",
-   "titre": "Pas de 2e job",
-   "statut": "Publié",
-   "date": "2026-11-18",
-   "lien": "https://www.instagram.com/caroleanneconciergerie/",
-   "note": "Publié le 18 nov. à 20 h",
-   "historique": [
-    {
-     "statut": "Publié",
-     "le": "2026-11-18"
-    }
-   ],
-   "sources": {
-    "doc": null,
-    "numero_dans_doc": null,
-    "drive": null,
-    "metricool": null,
-    "business_suite": true
-   }
+  "regles": {
+    "carrousels_programmes_minimum": 10,
+    "reels_en_attente_minimum": 15
   },
-  {
-   "id": "C-002",
-   "format": "Carrousel",
-   "titre": "Les 5 questions",
-   "statut": "Publié",
-   "date": "2026-11-19",
-   "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
-   "note": "Publié le 19 nov. à 12 h (Business Suite)",
-   "historique": [
-    {
-     "statut": "Publié",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": null,
-    "numero_dans_doc": null,
-    "drive": null,
-    "metricool": null,
-    "business_suite": true
-   }
+  "statuts": {
+    "Carrousel": [
+      "Idée à faire",
+      "Idée à valider",
+      "À créer",
+      "À valider",
+      "Programmé",
+      "Publié"
+    ],
+    "Réel": [
+      "Idée à faire",
+      "Idée à valider",
+      "Script à faire",
+      "Script à valider",
+      "À tourner",
+      "À monter",
+      "Prêt",
+      "Publié"
+    ]
   },
-  {
-   "id": "C-003",
-   "format": "Carrousel",
-   "titre": "Les 2 choses",
-   "statut": "Publié",
-   "date": "2026-11-20",
-   "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
-   "note": "Publié le 20 nov. à 7 h (Business Suite)",
-   "historique": [
-    {
-     "statut": "Publié",
-     "le": "2026-11-20"
-    }
-   ],
-   "sources": {
-    "doc": null,
-    "numero_dans_doc": null,
-    "drive": null,
-    "metricool": null,
-    "business_suite": true
-   }
+  "qui_doit_agir": {
+    "Idée à valider": "Lara",
+    "À valider": "Lara",
+    "Script à valider": "Lara",
+    "À tourner": "Carole-Anne"
   },
-  {
-   "id": "C-004",
-   "format": "Carrousel",
-   "titre": "Ce que j'aurais aimé savoir",
-   "statut": "Publié",
-   "date": "2026-11-21",
-   "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
-   "note": "Publié le 21 nov. à 7 h (Business Suite)",
-   "historique": [
+  "contenus": [
     {
-     "statut": "Publié",
-     "le": "2026-11-21"
-    }
-   ],
-   "sources": {
-    "doc": null,
-    "numero_dans_doc": null,
-    "drive": null,
-    "metricool": null,
-    "business_suite": true
-   }
-  },
-  {
-   "id": "C-005",
-   "format": "Carrousel",
-   "titre": "Les 8 étapes",
-   "statut": "Publié",
-   "date": "2026-11-22",
-   "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
-   "note": "Programmé sur Business Suite, 7 h",
-   "historique": [
-    {
-     "statut": "Publié",
-     "le": "2026-11-22"
-    }
-   ],
-   "sources": {
-    "doc": null,
-    "numero_dans_doc": null,
-    "drive": null,
-    "metricool": null,
-    "business_suite": true
-   }
-  },
-  {
-   "id": "C-006",
-   "format": "Carrousel",
-   "titre": "Si tu as entre 35 et 50 ans, lis ça",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 1, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-001",
+      "format": "Carrousel",
+      "titre": "Pas de 2e job",
+      "statut": "Publié",
+      "date": "2026-11-18",
+      "lien": "https://www.instagram.com/caroleanneconciergerie/",
+      "note": "Publié le 18 nov. à 20 h",
+      "historique": [
+        {
+          "statut": "Publié",
+          "le": "2026-11-18"
+        }
+      ],
+      "sources": {
+        "doc": null,
+        "numero_dans_doc": null,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 1,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-007",
-   "format": "Carrousel",
-   "titre": "Gérer plus de 150 Airbnb sans les acheter : sa méthode exacte",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 2, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-002",
+      "format": "Carrousel",
+      "titre": "Les 5 questions",
+      "statut": "Publié",
+      "date": "2026-11-19",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Publié le 19 nov. à 12 h (Business Suite)",
+      "historique": [
+        {
+          "statut": "Publié",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": null,
+        "numero_dans_doc": null,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 2,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-008",
-   "format": "Carrousel",
-   "titre": "Bon salaire, mais pas le temps de vivre",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 3, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-003",
+      "format": "Carrousel",
+      "titre": "Les 2 choses",
+      "statut": "Publié",
+      "date": "2026-11-20",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Publié le 20 nov. à 7 h (Business Suite)",
+      "historique": [
+        {
+          "statut": "Publié",
+          "le": "2026-11-20"
+        }
+      ],
+      "sources": {
+        "doc": null,
+        "numero_dans_doc": null,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 3,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-009",
-   "format": "Carrousel",
-   "titre": "Le ménage d'un Airbnb, ce n'est pas un ménage classique",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 4, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-004",
+      "format": "Carrousel",
+      "titre": "Ce que j'aurais aimé savoir",
+      "statut": "Publié",
+      "date": "2026-11-21",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Publié le 21 nov. à 7 h (Business Suite)",
+      "historique": [
+        {
+          "statut": "Publié",
+          "le": "2026-11-21"
+        }
+      ],
+      "sources": {
+        "doc": null,
+        "numero_dans_doc": null,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 4,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-010",
-   "format": "Carrousel",
-   "titre": "Ton job te vide mais tu ne peux pas partir ? Fais ça",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 5, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-005",
+      "format": "Carrousel",
+      "titre": "Les 8 étapes",
+      "statut": "Publié",
+      "date": "2026-11-22",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Programmé sur Business Suite, 7 h",
+      "historique": [
+        {
+          "statut": "Publié",
+          "le": "2026-11-22"
+        }
+      ],
+      "sources": {
+        "doc": null,
+        "numero_dans_doc": null,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 5,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-011",
-   "format": "Carrousel",
-   "titre": "C'est quoi, être co-hôte Airbnb ?",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 6, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 6,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-012",
-   "format": "Carrousel",
-   "titre": "Tout le monde est remplaçable au travail",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 7, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-006",
+      "format": "Carrousel",
+      "titre": "Si tu as entre 35 et 50 ans, lis ça",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 1, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 1,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 7,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-013",
-   "format": "Carrousel",
-   "titre": "10 business « ennuyeux » qui marchent toujours",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 8, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-007",
+      "format": "Carrousel",
+      "titre": "Gérer plus de 150 Airbnb sans les acheter : sa méthode exacte",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 2, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 2,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 8,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-014",
-   "format": "Carrousel",
-   "titre": "Ce qu'on imaginait vs la vraie vie",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 9, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 9,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-015",
-   "format": "Carrousel",
-   "titre": "Ce qu'on fait pour éviter les plaintes des voyageurs",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 10, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-008",
+      "format": "Carrousel",
+      "titre": "Bon salaire, mais pas le temps de vivre",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 3, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 3,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 10,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-016",
-   "format": "Carrousel",
-   "titre": "Le vrai prix d'un job confortable",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 11, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 11,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-017",
-   "format": "Carrousel",
-   "titre": "Les mamans vont toutes repenser leur carrière",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 12, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 12,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-018",
-   "format": "Carrousel",
-   "titre": "5 métiers où le client revient toujours",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 13, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 13,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-019",
-   "format": "Carrousel",
-   "titre": "Le burn-out n'est pas une faiblesse",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 14, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-009",
+      "format": "Carrousel",
+      "titre": "Le ménage d'un Airbnb, ce n'est pas un ménage classique",
+      "statut": "Publié",
+      "date": "2026-11-26",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Publié sur Business Suite le 26 nov. à 20 h 50 · Idée n° 4, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        },
+        {
+          "statut": "Publié",
+          "le": "2026-11-26"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 4,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 14,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-020",
-   "format": "Carrousel",
-   "titre": "Notre checklist de ménage, pièce par pièce",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 15, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 15,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-021",
-   "format": "Carrousel",
-   "titre": "Elle a gardé son salaire pour financer sa sortie",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 16, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 16,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-022",
-   "format": "Carrousel",
-   "titre": "Les 7 étapes du salariat",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 17, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 17,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-023",
-   "format": "Carrousel",
-   "titre": "Comment bien lancer une nouvelle annonce",
-   "statut": "À valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 18, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
+      "id": "C-010",
+      "format": "Carrousel",
+      "titre": "Ton job te vide mais tu ne peux pas partir ? Fais ça",
+      "statut": "Programmé",
+      "date": "2026-12-01",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Programmé sur Business Suite, 1er déc. à 7 h · Idée n° 5, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        },
+        {
+          "statut": "Programmé",
+          "le": "2026-11-30"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 5,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "À valider",
-     "le": "2026-11-24"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 18,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-024",
-   "format": "Carrousel",
-   "titre": "La crise de milieu de carrière des mamans qui travaillent",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 19, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 19,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-025",
-   "format": "Carrousel",
-   "titre": "Tu as craqué au travail, mais tu ne peux pas partir tout de suite",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 20, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 20,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-026",
-   "format": "Carrousel",
-   "titre": "Les 7 choses à avoir dans chaque salle de bain",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Idée n° 21, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 21,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-027",
-   "format": "Carrousel",
-   "titre": "Le pire avis qu'on a reçu, et ce qu'on a fait",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Il faut l'histoire du pire avis (Carole-Anne) · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 22,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-028",
-   "format": "Carrousel",
-   "titre": "Ce logement rapportait X par mois, aujourd'hui il fait Y",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Il faut les vrais chiffres d'un logement (Carole-Anne) · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 23,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "C-029",
-   "format": "Carrousel",
-   "titre": "J'ai quitté le métier de mes rêves : mon histoire",
-   "statut": "À créer",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
-   "note": "Il faut son parcours en quelques phrases (Carole-Anne) · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
-   "historique": [
-    {
-     "statut": "À créer",
-     "le": "2026-11-19"
-    }
-   ],
-   "sources": {
-    "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
-    "numero_dans_doc": 24,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-001",
-   "format": "Réel",
-   "titre": "Comment recommencer à 40 ou 50 ans, même si tu as tout perdu",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-011",
+      "format": "Carrousel",
+      "titre": "C'est quoi, être co-hôte Airbnb ?",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 6, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 6,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 1,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 1
-   }
-  },
-  {
-   "id": "R-002",
-   "format": "Réel",
-   "titre": "Ce que personne ne te dit quand tu quittes le salariat",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-012",
+      "format": "Carrousel",
+      "titre": "Tout le monde est remplaçable au travail",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 7, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 7,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 2,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 2
-   }
-  },
-  {
-   "id": "R-003",
-   "format": "Réel",
-   "titre": "Quelques mois après mon départ, j'ai reçu un appel",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-013",
+      "format": "Carrousel",
+      "titre": "10 business « ennuyeux » qui marchent toujours",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 8, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 8,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 3,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 3
-   }
-  },
-  {
-   "id": "R-004",
-   "format": "Réel",
-   "titre": "Je soutiens toutes les femmes qui ne veulent plus de promotion",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-014",
+      "format": "Carrousel",
+      "titre": "Ce qu'on imaginait vs la vraie vie",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 9, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 9,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 4,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 4
-   }
-  },
-  {
-   "id": "R-005",
-   "format": "Réel",
-   "titre": "Si tu as un travail, cette vidéo est pour toi",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-015",
+      "format": "Carrousel",
+      "titre": "Ce qu'on fait pour éviter les plaintes des voyageurs",
+      "statut": "Publié",
+      "date": "2026-11-28",
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
+      "note": "Publié sur Business Suite le 28 nov. à 21 h 16 · Idée n° 10, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        },
+        {
+          "statut": "Publié",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 10,
+        "drive": null,
+        "metricool": null,
+        "business_suite": true
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 5,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 5
-   }
-  },
-  {
-   "id": "R-006",
-   "format": "Réel",
-   "titre": "Ce que j'aurais aimé dire à la femme que j'étais",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-016",
+      "format": "Carrousel",
+      "titre": "Le vrai prix d'un job confortable",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 11, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 11,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 6,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 6
-   }
-  },
-  {
-   "id": "R-007",
-   "format": "Réel",
-   "titre": "Tu t'ennuies au travail juste après avoir maîtrisé ton métier ?",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
-   "historique": [
-    {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-017",
+      "format": "Carrousel",
+      "titre": "Les mamans vont toutes repenser leur carrière",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 12, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 12,
+        "drive": null,
+        "metricool": null
+      }
     },
     {
-     "statut": "Script à valider",
-     "le": "2026-11-28"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 7,
-    "drive": null,
-    "metricool": null,
-    "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
-    "numero_dans_doc_script": 7
-   }
-  },
-  {
-   "id": "R-008",
-   "format": "Réel",
-   "titre": "J'ai [âge] ans et j'en suis à ma [X]e vie pro",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Carole-Anne a répondu le 28/11 (âge et parcours) : script à écrire",
-   "historique": [
+      "id": "C-018",
+      "format": "Carrousel",
+      "titre": "5 métiers où le client revient toujours",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 13, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 13,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 8,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-009",
-   "format": "Réel",
-   "titre": "Pour mes copines de 40 ans qui ont peur de se faire avoir par une formation",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [
+      "id": "C-019",
+      "format": "Carrousel",
+      "titre": "Le burn-out n'est pas une faiblesse",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 14, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 14,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 9,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-010",
-   "format": "Réel",
-   "titre": "Tier list des business qu'on vend aux femmes de 40 ans",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [
+      "id": "C-020",
+      "format": "Carrousel",
+      "titre": "Notre checklist de ménage, pièce par pièce",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 15, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 15,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 10,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-011",
-   "format": "Réel",
-   "titre": "Si j'entends encore qu'on a toutes les mêmes 24 heures…",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [
+      "id": "C-021",
+      "format": "Carrousel",
+      "titre": "Elle a gardé son salaire pour financer sa sortie",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 16, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 16,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 11,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-012",
-   "format": "Réel",
-   "titre": "Gérer des Airbnb n'est pas un « side hustle »",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [
+      "id": "C-022",
+      "format": "Carrousel",
+      "titre": "Les 7 étapes du salariat",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 17, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 17,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 12,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-013",
-   "format": "Réel",
-   "titre": "Le pire avis qu'on a reçu (ou celui qu'on a fait supprimer)",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Carole-Anne a répondu le 28/11 (mauvais avis) : script à écrire",
-   "historique": [
+      "id": "C-023",
+      "format": "Carrousel",
+      "titre": "Comment bien lancer une nouvelle annonce",
+      "statut": "À valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 18, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        },
+        {
+          "statut": "À valider",
+          "le": "2026-11-24"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 18,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 13,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-014",
-   "format": "Réel",
-   "titre": "Comment on protège les logements des mauvais voyageurs",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [
+      "id": "C-024",
+      "format": "Carrousel",
+      "titre": "La crise de milieu de carrière des mamans qui travaillent",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 19, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 19,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 14,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-015",
-   "format": "Réel",
-   "titre": "Logement rempli à 100 % ? Tu perds de l'argent",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Corrigée le 12 nov. après tes retours",
-   "historique": [
+      "id": "C-025",
+      "format": "Carrousel",
+      "titre": "Tu as craqué au travail, mais tu ne peux pas partir tout de suite",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 20, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 20,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
-    }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 15,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-016",
-   "format": "Réel",
-   "titre": "Combien m'a rapporté un logement la 1re année, mois par mois",
-   "statut": "Script à faire",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Lara a donné un chiffre le 28/11 (commission d'un T2 sur un an) ; le détail mois par mois manque encore",
-   "historique": [
+      "id": "C-026",
+      "format": "Carrousel",
+      "titre": "Les 7 choses à avoir dans chaque salle de bain",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Idée n° 21, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 21,
+        "drive": null,
+        "metricool": null
+      }
+    },
     {
-     "statut": "Script à faire",
-     "le": "2026-11-27"
+      "id": "C-027",
+      "format": "Carrousel",
+      "titre": "Le pire avis qu'on a reçu, et ce qu'on a fait",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Il faut l'histoire du pire avis (Carole-Anne) · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 22,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "C-028",
+      "format": "Carrousel",
+      "titre": "Ce logement rapportait X par mois, aujourd'hui il fait Y",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Il faut les vrais chiffres d'un logement (Carole-Anne) · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 23,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "C-029",
+      "format": "Carrousel",
+      "titre": "J'ai quitté le métier de mes rêves : mon histoire",
+      "statut": "À créer",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8/edit",
+      "note": "Il faut son parcours en quelques phrases (Carole-Anne) · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels »)",
+      "historique": [
+        {
+          "statut": "À créer",
+          "le": "2026-11-19"
+        }
+      ],
+      "sources": {
+        "doc": "1zm1jgoOck55N9FRmcLUlIEoq_7-VgsCk6H-rnhq56d8",
+        "numero_dans_doc": 24,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-001",
+      "format": "Réel",
+      "titre": "Comment recommencer à 40 ou 50 ans, même si tu as tout perdu",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 1,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 1
+      }
+    },
+    {
+      "id": "R-002",
+      "format": "Réel",
+      "titre": "Ce que personne ne te dit quand tu quittes le salariat",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 2,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 2
+      }
+    },
+    {
+      "id": "R-003",
+      "format": "Réel",
+      "titre": "Quelques mois après mon départ, j'ai reçu un appel",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 3,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 3
+      }
+    },
+    {
+      "id": "R-004",
+      "format": "Réel",
+      "titre": "Je soutiens toutes les femmes qui ne veulent plus de promotion",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 4,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 4
+      }
+    },
+    {
+      "id": "R-005",
+      "format": "Réel",
+      "titre": "Si tu as un travail, cette vidéo est pour toi",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 5,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 5
+      }
+    },
+    {
+      "id": "R-006",
+      "format": "Réel",
+      "titre": "Ce que j'aurais aimé dire à la femme que j'étais",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 6,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 6
+      }
+    },
+    {
+      "id": "R-007",
+      "format": "Réel",
+      "titre": "Tu t'ennuies au travail juste après avoir maîtrisé ton métier ?",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
+      "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8)",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        },
+        {
+          "statut": "Script à valider",
+          "le": "2026-11-28"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 7,
+        "drive": null,
+        "metricool": null,
+        "doc_script": "1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s",
+        "numero_dans_doc_script": 7
+      }
+    },
+    {
+      "id": "R-008",
+      "format": "Réel",
+      "titre": "J'ai [âge] ans et j'en suis à ma [X]e vie pro",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Carole-Anne a répondu le 28/11 (âge et parcours) : script à écrire",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 8,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-009",
+      "format": "Réel",
+      "titre": "Pour mes copines de 40 ans qui ont peur de se faire avoir par une formation",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Corrigée le 12 nov. après tes retours",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 9,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-010",
+      "format": "Réel",
+      "titre": "Tier list des business qu'on vend aux femmes de 40 ans",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Corrigée le 12 nov. après tes retours",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 10,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-011",
+      "format": "Réel",
+      "titre": "Si j'entends encore qu'on a toutes les mêmes 24 heures…",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Corrigée le 12 nov. après tes retours",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 11,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-012",
+      "format": "Réel",
+      "titre": "Gérer des Airbnb n'est pas un « side hustle »",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Corrigée le 12 nov. après tes retours",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 12,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-013",
+      "format": "Réel",
+      "titre": "Le pire avis qu'on a reçu (ou celui qu'on a fait supprimer)",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Carole-Anne a répondu le 28/11 (mauvais avis) : script à écrire",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 13,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-014",
+      "format": "Réel",
+      "titre": "Comment on protège les logements des mauvais voyageurs",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Corrigée le 12 nov. après tes retours",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 14,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-015",
+      "format": "Réel",
+      "titre": "Logement rempli à 100 % ? Tu perds de l'argent",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Corrigée le 12 nov. après tes retours",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 15,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-016",
+      "format": "Réel",
+      "titre": "Combien m'a rapporté un logement la 1re année, mois par mois",
+      "statut": "Script à faire",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Lara a donné un chiffre le 28/11 (commission d'un T2 sur un an) ; le détail mois par mois manque encore",
+      "historique": [
+        {
+          "statut": "Script à faire",
+          "le": "2026-11-27"
+        }
+      ],
+      "sources": {
+        "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
+        "numero_dans_doc": 16,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-017",
+      "format": "Réel",
+      "titre": "Corvées de départ",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 1,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-018",
+      "format": "Réel",
+      "titre": "Crise de la quarantaine",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 2,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-019",
+      "format": "Réel",
+      "titre": "Locataire à 40 ans",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 3,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-020",
+      "format": "Réel",
+      "titre": "Femme de 40 ans",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 4,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-021",
+      "format": "Réel",
+      "titre": "CDI 2027",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 5,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-022",
+      "format": "Réel",
+      "titre": "6 choses avant de quitter son job",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 6,
+        "drive": null,
+        "metricool": null
+      }
+    },
+    {
+      "id": "R-023",
+      "format": "Réel",
+      "titre": "Recommencer",
+      "statut": "Script à valider",
+      "date": null,
+      "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
+      "note": "Script corrigé le 12 nov. (coiffure retirée)",
+      "historique": [],
+      "sources": {
+        "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
+        "numero_dans_doc": 7,
+        "drive": null,
+        "metricool": null
+      }
     }
-   ],
-   "sources": {
-    "doc": "1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0",
-    "numero_dans_doc": 16,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-017",
-   "format": "Réel",
-   "titre": "Corvées de départ",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 1,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-018",
-   "format": "Réel",
-   "titre": "Crise de la quarantaine",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 2,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-019",
-   "format": "Réel",
-   "titre": "Locataire à 40 ans",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 3,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-020",
-   "format": "Réel",
-   "titre": "Femme de 40 ans",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 4,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-021",
-   "format": "Réel",
-   "titre": "CDI 2027",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 5,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-022",
-   "format": "Réel",
-   "titre": "6 choses avant de quitter son job",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 6,
-    "drive": null,
-    "metricool": null
-   }
-  },
-  {
-   "id": "R-023",
-   "format": "Réel",
-   "titre": "Recommencer",
-   "statut": "Script à valider",
-   "date": null,
-   "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
-   "sources": {
-    "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
-    "numero_dans_doc": 7,
-    "drive": null,
-    "metricool": null
-   }
-  }
- ],
- "taches": [
-  {
-   "id": "T-001",
-   "tache": "Freebie : ManyChat ne renvoie plus vers le challenge",
-   "deadline": "2026-11-18",
-   "fait": true,
-   "fait_le": "2026-11-18",
-   "lien": "https://manychat.com/"
-  },
-  {
-   "id": "T-002",
-   "tache": "Freebie : envoyer la V1 à Lara",
-   "deadline": "2026-11-18",
-   "fait": true,
-   "fait_le": "2026-11-18",
-   "lien": "https://regraguiyouned-collab.github.io/plan-4-etapes/"
-  },
-  {
-   "id": "T-003",
-   "tache": "Freebie : demander le mail dès la 1re page du quiz",
-   "deadline": "2026-11-18",
-   "fait": true,
-   "fait_le": "2026-11-18",
-   "lien": "https://regraguiyouned-collab.github.io/plan-4-etapes/"
-  },
-  {
-   "id": "T-004",
-   "tache": "Freebie : mettre le lien au nom de « Carole-Anne conciergerie »",
-   "deadline": null,
-   "fait": true,
-   "fait_le": "2026-11-18",
-   "lien": "https://plan.caroleanneconciergerie.fr"
-  },
-  {
-   "id": "T-005",
-   "tache": "Envoyer à Lara le planning de posting mis à jour",
-   "deadline": "2026-11-18",
-   "fait": false,
-   "fait_le": null,
-   "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630"
-  },
-  {
-   "id": "T-006",
-   "tache": "Script de la vidéo YouTube",
-   "deadline": "2026-11-29",
-   "fait": false,
-   "fait_le": null,
-   "note": "Lara relance le 24/11 ; Younes promet le script « cette semaine », à tourner avec les réels"
-  },
-  {
-   "id": "T-007",
-   "tache": "Envoyer à Lara les 10 premiers carrousels (design + copy)",
-   "deadline": "2026-11-22",
-   "fait": true,
-   "fait_le": "2026-11-24",
-   "lien": "https://f.io/LSNvOQdH"
-  },
-  {
-   "id": "T-008",
-   "tache": "Envoyer à Lara les scripts des 16 idées de réels validées",
-   "deadline": "2026-11-28",
-   "fait": false,
-   "fait_le": null,
-   "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
-   "note": "Promis par Younes le 27/11. 7 scripts sur 16 envoyés le 28/11 (idées 1 à 7) ; il en reste 9"
-  }
- ],
- "url_deplacements": "https://script.google.com/macros/s/AKfycbzFLTAo2hETPspJe6zKAqHTSxWpxfmFZyYIrIPsCgfNOZoB4kSyyjOoGqsdSoQMGAO-/exec",
- "deplacements_lus_jusqu_a": "2026-11-18T20:11:00.000Z"
+  ],
+  "taches": [
+    {
+      "id": "T-001",
+      "tache": "Freebie : ManyChat ne renvoie plus vers le challenge",
+      "deadline": "2026-11-18",
+      "fait": true,
+      "fait_le": "2026-11-18",
+      "lien": "https://manychat.com/"
+    },
+    {
+      "id": "T-002",
+      "tache": "Freebie : envoyer la V1 à Lara",
+      "deadline": "2026-11-18",
+      "fait": true,
+      "fait_le": "2026-11-18",
+      "lien": "https://regraguiyouned-collab.github.io/plan-4-etapes/"
+    },
+    {
+      "id": "T-003",
+      "tache": "Freebie : demander le mail dès la 1re page du quiz",
+      "deadline": "2026-11-18",
+      "fait": true,
+      "fait_le": "2026-11-18",
+      "lien": "https://regraguiyouned-collab.github.io/plan-4-etapes/"
+    },
+    {
+      "id": "T-004",
+      "tache": "Freebie : mettre le lien au nom de « Carole-Anne conciergerie »",
+      "deadline": null,
+      "fait": true,
+      "fait_le": "2026-11-18",
+      "lien": "https://plan.caroleanneconciergerie.fr"
+    },
+    {
+      "id": "T-005",
+      "tache": "Envoyer à Lara le planning de posting mis à jour",
+      "deadline": "2026-11-18",
+      "fait": false,
+      "fait_le": null,
+      "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630"
+    },
+    {
+      "id": "T-006",
+      "tache": "Script de la vidéo YouTube",
+      "deadline": "2026-11-29",
+      "fait": false,
+      "fait_le": null,
+      "note": "Lara relance le 24/11 ; Younes promet le script « cette semaine », à tourner avec les réels"
+    },
+    {
+      "id": "T-007",
+      "tache": "Envoyer à Lara les 10 premiers carrousels (design + copy)",
+      "deadline": "2026-11-22",
+      "fait": true,
+      "fait_le": "2026-11-24",
+      "lien": "https://f.io/LSNvOQdH"
+    },
+    {
+      "id": "T-008",
+      "tache": "Envoyer à Lara les scripts des 16 idées de réels validées",
+      "deadline": "2026-11-28",
+      "fait": false,
+      "fait_le": null,
+      "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
+      "note": "Promis par Younes le 27/11. 7 scripts sur 16 envoyés le 28/11 (idées 1 à 7) ; il en reste 9"
+    }
+  ],
+  "url_deplacements": "https://script.google.com/macros/s/AKfycbzFLTAo2hETPspJe6zKAqHTSxWpxfmFZyYIrIPsCgfNOZoB4kSyyjOoGqsdSoQMGAO-/exec",
+  "deplacements_lus_jusqu_a": "2026-11-18T20:11:00.000Z"
 }
