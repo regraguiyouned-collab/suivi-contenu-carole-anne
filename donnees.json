@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-12-01T20:47",
+ "derniere_mise_a_jour": "2026-12-02T06:14",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -274,7 +274,7 @@
    "id": "C-010",
    "format": "Carrousel",
    "titre": "Ton job te vide mais tu ne peux pas partir ? Fais ça",
-   "statut": "Programmé",
+   "statut": "Publié",
    "date": "2026-12-01",
    "lien": "https://business.facebook.com/latest/content_calendar?asset_id=104528551402981&business_id=1713534186632630",
    "note": "Programmé sur Business Suite, 1er déc. à 7 h · Idée n° 5, envoyée le 18 nov. · validée par Lara sur WhatsApp le 19 nov. (« c'est ok pr les caroussels ») · envoyé à Lara sur Frame.io le 24 nov. (https://f.io/LSNvOQdH), révisions faites par Younes le 26 nov. (même lien), en attente du retour de Lara",
@@ -290,6 +290,10 @@
     {
      "statut": "Programmé",
      "le": "2026-11-30"
+    },
+    {
+     "statut": "Publié",
+     "le": "2026-12-01"
     }
    ],
    "sources": {
