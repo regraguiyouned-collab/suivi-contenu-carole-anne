@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-12-02T06:14",
+ "derniere_mise_a_jour": "2026-12-03T06:13",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -1284,6 +1284,14 @@
    "fait_le": null,
    "lien": "https://docs.google.com/document/d/1NnxHb9MJY7DMSal71oK2p0aVuo5I2CYg88lIL5FJub0/edit",
    "note": "Promis par Younes le 27/11. 7 scripts sur 16 envoyés le 28/11 (idées 1 à 7) ; il en reste 9"
+  },
+  {
+   "id": "T-009",
+   "tache": "Envoyer à Lara les réels tournés par Carole-Anne (dossier « Réels novembre 2026 »)",
+   "deadline": "2026-12-03",
+   "fait": false,
+   "fait_le": null,
+   "note": "Promis par Younes le 02/12 : « je vais m'en occuper aujourd'hui et t'envoyer ça demain »"
   }
  ],
  "url_deplacements": "https://script.google.com/macros/s/AKfycbzFLTAo2hETPspJe6zKAqHTSxWpxfmFZyYIrIPsCgfNOZoB4kSyyjOoGqsdSoQMGAO-/exec",
