@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-12-03T06:13",
+ "derniere_mise_a_jour": "2026-12-04T03:15",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -1264,9 +1264,10 @@
    "id": "T-006",
    "tache": "Script de la vidéo YouTube",
    "deadline": "2026-11-29",
-   "fait": false,
-   "fait_le": null,
-   "note": "Lara relance le 24/11 ; Younes promet le script « cette semaine », à tourner avec les réels"
+   "fait": true,
+   "fait_le": "2026-12-04",
+   "note": "Script envoyé à Lara le 04/12 (doc « Long-form »). On attend son retour",
+   "lien": "https://docs.google.com/document/d/1feP0HQipQVZajnr20qbGPWQXdRzg8SGMt2SaafTR9Ig/edit"
   },
   {
    "id": "T-007",
@@ -1289,9 +1290,10 @@
    "id": "T-009",
    "tache": "Envoyer à Lara les réels tournés par Carole-Anne (dossier « Réels novembre 2026 »)",
    "deadline": "2026-12-03",
-   "fait": false,
-   "fait_le": null,
-   "note": "Promis par Younes le 02/12 : « je vais m'en occuper aujourd'hui et t'envoyer ça demain »"
+   "fait": true,
+   "fait_le": "2026-12-04",
+   "note": "Fait le 04/12 : Younes envoie à Lara « les 4 premiers réels » montés (Frame.io). On attend son retour",
+   "lien": "https://f.io/Nlmp6Zya"
   }
  ],
  "url_deplacements": "https://script.google.com/macros/s/AKfycbzFLTAo2hETPspJe6zKAqHTSxWpxfmFZyYIrIPsCgfNOZoB4kSyyjOoGqsdSoQMGAO-/exec",
