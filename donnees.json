@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-12-04T08:58",
+ "derniere_mise_a_jour": "2026-12-04T20:52",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -1206,11 +1206,16 @@
    "id": "R-023",
    "format": "Réel",
    "titre": "Recommencer",
-   "statut": "Script à valider",
-   "date": null,
+   "statut": "Publié",
+   "date": "2026-12-04",
    "lien": "https://docs.google.com/document/d/1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E/edit",
-   "note": "Script corrigé le 12 nov. (coiffure retirée)",
-   "historique": [],
+   "note": "Publié le 4 déc. vers 20 h 45 (Business Suite, FB + Insta) : « Combien de fois tu peux changer de vie ? »",
+   "historique": [
+    {
+     "statut": "Publié",
+     "le": "2026-12-04"
+    }
+   ],
    "sources": {
     "doc": "1jy3t1uhkeAZRYn6UDQOzPWu1VA7J3OnD4td2LUjvb5E",
     "numero_dans_doc": 7,
