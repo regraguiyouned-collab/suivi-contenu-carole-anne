@@ -1,6 +1,6 @@
 {
  "_lisez_moi": "Seul fichier de données de la page. La page calcule le reste. Chaque contenu garde son id pour toujours ; on ne supprime pas, on passe 'retire': true. 'sources' dit d'où vient chaque contenu (doc Google + numéro dans le doc). Le suivi automatique est dans le dossier 'suivi' (local, pas sur GitHub).",
- "derniere_mise_a_jour": "2026-12-05T10:18",
+ "derniere_mise_a_jour": "2026-12-05T14:14",
  "donnees_exemple": false,
  "liens_rapides": [
   {
@@ -735,7 +735,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
@@ -762,7 +762,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
@@ -789,7 +789,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
@@ -816,7 +816,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
@@ -843,7 +843,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
@@ -870,7 +870,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
@@ -897,7 +897,7 @@
    "statut": "Script à valider",
    "date": null,
    "lien": "https://docs.google.com/document/d/1FSe7xqYDZYjURKh7nc-tprYOaHdC6A4DPA6fnOaTh9s/edit",
-   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès au doc (05/12)",
+   "note": "Script envoyé à Lara le 28/11 (doc Scripts Batch 8). Lien renvoyé le 05/12 ; Lara demande l'accès, Younes répond « C'est bon » (05/12). On attend son retour",
    "historique": [
     {
      "statut": "Script à faire",
